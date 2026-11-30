@@ -18,7 +18,7 @@ hey chaval es lo que hay
 
 La diferencia básicamente es que **Git funciona en tu ordenador** (no necesita internet para guardar tus cambios) y **GitHub es la web** donde subes todo para tenerlo en la nube y compartirlo.
 
-
+## glosario
 
 | Término | Qué significa para mí |
 |**Repositorio** | La carpeta de mi proyecto donde se guardan mis archivos y todo el historial de cambios.|
