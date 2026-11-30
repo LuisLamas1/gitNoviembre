@@ -7,7 +7,7 @@ hey chaval es lo que hay
 
 
 
-(<img width="1919" height="927" alt="captura-repo" src="https://github.com/user-attachments/assets/f18a3569-c3b4-456e-84f3-6e4b834fd4b1" />)
+<img width="1919" height="927" alt="captura-repo" src="https://github.com/user-attachments/assets/f18a3569-c3b4-456e-84f3-6e4b834fd4b1" />
 
 
 
