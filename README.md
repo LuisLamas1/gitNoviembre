@@ -5,7 +5,8 @@ hey chaval es lo que hay
 **no tengo casa**y*anotop at*
 - lamine yamal para bien o para mal heychaval no esta nada mal es lo que hay
 
-![Captura de pantalla de mi repositorio](img/captura-repo.png)
+![Uploading captura-repo.png…]()
+
 
 
 # Mi primera práctica con Git y GitHub
