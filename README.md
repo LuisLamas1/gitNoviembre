@@ -5,7 +5,8 @@ hey chaval es lo que hay
 **no tengo casa**y*anotop at*
 - lamine yamal para bien o para mal heychaval no esta nada mal es lo que hay
 
-![Uploading captura-repo.png…]()
+img width="1919" height="927" alt="captura-repo" src="https://github.com/user-attachments/assets/a72c3831-cbfe-4249-ace0-84d9d51cd974" 
+
 
 
 
