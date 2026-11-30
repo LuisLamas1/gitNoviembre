@@ -5,7 +5,7 @@ hey chaval es lo que hay
 **no tengo casa**y*anotop at*
 - lamine yamal para bien o para mal heychaval no esta nada mal es lo que hay
 
-[hola] (https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnSgZUg2WwNSeVc8mqBCnGeqSS6--IoZG9hwYLYcUcb6tqR1OCMPHUr9w&s=10)
+![descripción](imágenes/captura.png)
 # Mi primera práctica con Git y GitHub
 
 **Luis Lamas Cuevas**
